@@ -1,0 +1,7 @@
+name = "admatic-pro-game"
+main = "worker.js"
+compatibility_date = "2026-12-05"
+
+routes = [
+  { pattern = "admatic.pro/pro*", zone_name = "admatic.pro" }
+]
